@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고급선택자 _ 속성선택자</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        ul,li{
+            list-style: none;
+        }
+        ul{
+            width: 600px;
+            display: flex;
+            gap: 10px;
+            background-color: chartreuse;
+            padding: 10px;
+            text-align: center;
+        }
+        ul > li{
+            width: calc(100% / 5);
+            padding: 10px 0;
+            background-color: blanchedalmond;
+        }
+        a{
+            color: #333;
+            text-decoration: none;
+        }
+        a[href]{
+            /* background-color: violet; */
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a>메인 메뉴:</a></li>
+        <li><a href="#">메뉴 1</a></li>
+        <li><a href="#">메뉴 2</a></li>
+        <li><a href="#">메뉴 3</a></li>
+        <li><a href="#">메뉴 4</a></li>
+    </ul>
+</body>
+</html>

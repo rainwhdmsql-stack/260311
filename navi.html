@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        ul,li{
+            list-style: none;
+        }
+        a{
+            text-decoration: none;
+        }
+        .container{
+            width: 960px;
+            margin: 0 auto;
+            background-color: rgb(181, 221, 34);
+        }
+        .navi > ul{
+            display: flex;
+        }
+        .navi > ul > li{
+            width: calc(100% / 4);
+            background-color: burlywood;
+        }
+        .navi > ul > li > a{
+            width: 100%;
+            padding: 10px 0;
+            display: block;
+            text-align: center;
+            color: #b95c5c;
+            background-color: azure;
+        }
+        /* hover -> 커서 올리면 색 바꿀 수 있게끔.. 해줌.. */
+        .navi > ul > li > a:hover{
+            background-color: rgb(110, 184, 228);
+            color: aliceblue;}
+        /*  메뉴 눌렀을 때 색상 다르게 설정 */
+        .navi > ul > li > a:focus{
+            background-color: #4696d8;
+        }
+        /* 메뉴 페이지에 다녀왔을 때 나타내는 설정 */
+        .navi > ul > li > a:visited{
+            color: #333;
+            text-decoration: underline;
+        }
+        /* 클릭 중에 잠깐 드러나는 메뉴색 */
+        .navi > ul > li > a:active{
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="navi">
+            <ul>
+                <li><a href="#">이용안내</a></li>
+                <li><a href="#">예약하기</a></li>
+                <li><a href="#">예약 방법 및 요금</a></li>
+                <li><a href="#">객실 소개</a></li>
+            </ul>
+        </nav>
+    </div>
+</body>
+</html>
